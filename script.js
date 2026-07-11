@@ -1,5 +1,5 @@
 // Practice question solving file
 
-let arr = ["React","Node"];
-let [frontend, backend] = arr
-console.log(`frontend: ${frontend}\nbackend: ${backend}`);
+// import filename from "./export.js";
+// import {PI} from "./export.js";
+// console.log(filename, PI);
